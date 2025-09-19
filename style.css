@@ -1,0 +1,46 @@
+h1{
+    color: red;
+}
+h2{
+    color: rgb(6, 236, 6);
+    font-style: italic;
+}
+.under{
+    text-decoration: line-through;
+}
+.bg{
+    background-color: yellow;
+}
+.line-under{
+    text-decoration: underline;
+    font-style: italic;
+}
+.ucolor{
+    color: brown;
+    letter-spacing: 5px;
+}
+.uc{
+    background-color: yellow;
+    font-weight: bold;
+}
+h3{
+    font-weight: lighter;
+    color: brown;
+}
+.small{
+    color: brown;
+    font-size:xx-small;
+}
+.i{
+    color: brown;
+    font-style: italic;
+}
+a{
+    background-color: yellow;
+    text-decoration: none;
+    color: brown;
+}
+.tt{
+    color: red;
+    margin-bottom: 55px;
+}
